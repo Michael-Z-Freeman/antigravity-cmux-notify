@@ -1,0 +1,23 @@
+{
+  "cmux-notify": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/absolute/path/to/antigravity-cmux-notify/hooks/antigravity-cmux-notify.sh Stop",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/absolute/path/to/antigravity-cmux-notify/hooks/antigravity-cmux-notify.sh PostToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
